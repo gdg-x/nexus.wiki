@@ -6,6 +6,10 @@
 - [@angular/router Beta.2 docs](https://angular.io/docs/ts/latest/guide/router.html)
 - [Angular Material2](https://github.com/angular/material2/tree/master/src/components)
 
+## Getting Started
+
+- Clone repo `git clone git@github.com:gdg-x/nexus.git`
+
 ## Tasks
 
 - Change `app.component.html` to use a Polymer [paper-toolbar](https://elements.polymer-project.org/elements/paper-toolbar?view=demo:demo/index.html&active=paper-toolbar), [paper-button](https://elements.polymer-project.org/elements/paper-button?view=demo:demo/index.html&active=paper-button), and [paper-icon-button](https://elements.polymer-project.org/elements/paper-icon-button?view=demo:demo/index.html&active=paper-icon-button).
