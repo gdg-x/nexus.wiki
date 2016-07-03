@@ -15,3 +15,6 @@
 
 - Upgrade Routing from `router-deprecated@2.0.0-rc.2` to `@angular/router@3.0.0-beta.2`.
 - Upgrade `groups.component.html` from a `md-nav-list` to a `vaadin-grid` with name and info columns, paging, etc.
+- Create a Gallery component under each group page that allows logged in users to upload and view images via [Firebase Storage](https://firebase.google.com/docs/storage/web/upload-files).
+- Convert the app to use [iron-flex-layout](https://elements.polymer-project.org/elements/iron-flex-layout?view=demo:demo/index.html&active=iron-flex-layout) instead of the global styles from Angular Material 1.x in `app/shared/layouts.css`.
+- Update `GroupEventsService` functions `getAbout()` and `getEvents()` to take in a dynamic `groupName` instead of always using `GDG-Kansas-City`. This should make the app much more useful and dynamic!
