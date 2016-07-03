@@ -14,6 +14,7 @@
 - `cd nexus`
 - `git checkout origin/angularMeetups`
 - `npm i`
+- `npm install -g angular-cli`
 - `ng serve`
 
 ## Tasks
