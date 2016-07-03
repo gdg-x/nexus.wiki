@@ -10,6 +10,7 @@
 
 - Change `app.component.html` to use a Polymer [paper-toolbar](https://elements.polymer-project.org/elements/paper-toolbar?view=demo:demo/index.html&active=paper-toolbar), [paper-button](https://elements.polymer-project.org/elements/paper-button?view=demo:demo/index.html&active=paper-button), and [paper-icon-button](https://elements.polymer-project.org/elements/paper-icon-button?view=demo:demo/index.html&active=paper-icon-button).
 - Change `groups.component.html` to use a [Google Map Component](https://elements.polymer-project.org/elements/google-map) instead of the `app-chapter-map` which uses [angular2-google-maps](https://github.com/SebastianM/angular2-google-maps).
+- Update `UsersService` to check that a user does not exist in the [Firebase Database](https://firebase.google.com/docs/database/web/retrieve-data) via [AngularFire2](https://github.com/angular/angularfire2/blob/master/docs/4-querying-lists.md) before adding them to the `/users` list.
 
 ### Advanced Tasks
 
