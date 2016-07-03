@@ -8,7 +8,9 @@
 
 ## Getting Started
 
-- Clone repo `git clone https://github.com/gdg-x/nexus.git`
+- Open [repo page](https://github.com/gdg-x/nexus/tree/angularMeetups)
+- Fork it
+- Clone your repo for example: `git clone https://github.com/gdg-x/nexus.git`
 - `cd nexus`
 - `npm i`
 - `ng serve`
