@@ -8,7 +8,7 @@
 
 ## Getting Started
 
-- Clone repo `https://github.com/gdg-x/nexus.git`
+- Clone repo `git clone https://github.com/gdg-x/nexus.git`
 - `cd nexus`
 - `npm i`
 - `ng serve`
