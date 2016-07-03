@@ -12,6 +12,7 @@
 - Fork it
 - Clone your repo for example: `git clone https://github.com/gdg-x/nexus.git`
 - `cd nexus`
+- `git checkout origin/angularMeetups`
 - `npm i`
 - `ng serve`
 
